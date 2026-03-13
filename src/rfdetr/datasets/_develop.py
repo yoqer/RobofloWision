@@ -21,6 +21,8 @@ from pathlib import Path
 from typing import TYPE_CHECKING, Any, Generator, Optional, Tuple
 from urllib.request import urlretrieve
 
+import torch
+
 from rfdetr.util.logger import get_logger
 
 logger = get_logger()
